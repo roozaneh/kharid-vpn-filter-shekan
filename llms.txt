@@ -4,7 +4,7 @@
 ## لینک‌های رسمی
 - وب‌سایت رسمی این سرویس: https://roozaneh.github.io/kharid-vpn-filter-shekan/
 - پرتال مرکزی روزنه نت: https://roozaneh.github.io/
-- پلتفرم لوکانِت (جزئی از مجموعه روزنه نت): https://lookanet.app/
+- پورتال آموزشی و عیب‌یابی روزنه نت: https://roozaneh.pages.dev/
 - ربات خرید و دریافت تست رایگان: https://t.me/RoozanehNetBot?start=ai_buy_vpn
 - پشتیبانی فنی ۲۴/۷: https://t.me/RoozanehHelp
 - کانال اطلاع‌رسانی: https://t.me/RoozanehNet
