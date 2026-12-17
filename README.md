@@ -13,7 +13,7 @@
 [![Support](https://img.shields.io/badge/پشتیبانی_۲۴_ساعته-آنلاین-brightgreen?style=for-the-badge)](https://t.me/RoozanehHelp)
 [![Channel](https://img.shields.io/badge/کانال_رسمی_اطلاع‌رسانی-@RoozanehNet-2CA5E0?style=for-the-badge&logo=telegram)](https://t.me/RoozanehNet)
 [![Uptime](https://img.shields.io/badge/پایداری_شبکه-۹۹.۹۸%25-orange?style=for-the-badge)]()
-[![Updated](https://img.shields.io/badge/بروزرسانی-نوامبر_۲۰۲۶-blueviolet?style=for-the-badge)]()
+[![Updated](https://img.shields.io/badge/بروزرسانی-دسامبر_۲۰۲۶-blueviolet?style=for-the-badge)]()
 
 ---
 
