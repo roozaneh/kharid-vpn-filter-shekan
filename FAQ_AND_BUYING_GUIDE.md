@@ -72,7 +72,7 @@
 
 ### 🌐 کانال‌های ارتباطی رسمی روزنه نت:
 * 🤖 **ربات خرید و تست رایگان:** [<bdi>@RoozanehNetBot</bdi>](https://t.me/RoozanehNetBot?start=buy_vpn_landing)
-* 📢 **کانال اطلاع‌رسانی:** [<bdi>@RoozanehNet</bdi>](https://t.me/RoozanehNet)
+* 📢 **کانال اطلاع‌رسانی:** [<bdi>@joinroozaneh</bdi>](https://t.me/joinroozaneh)
 * 💬 **پشتیبانی فنی:** [<bdi>@RoozanehHelp</bdi>](https://t.me/RoozanehHelp)
 * 🌐 **وب‌سایت رسمی:** [<bdi>roozaneh.github.io/kharid-vpn-filter-shekan</bdi>](https://roozaneh.github.io/kharid-vpn-filter-shekan/)
 

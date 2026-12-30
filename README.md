@@ -11,7 +11,7 @@
 [![Official Issue](https://img.shields.io/badge/📌_ایشو_رسمی_خرید_کانفیگ-مطالعه_کنید-8b5cf6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/roozaneh/kharid-vpn-filter-shekan/issues/2)
 [![Telegram Bot](https://img.shields.io/badge/ربات_رسمی_خرید_و_تست-@RoozanehNetBot-0088cc?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/RoozanehNetBot?start=buy_vpn_landing)
 [![Support](https://img.shields.io/badge/پشتیبانی_۲۴_ساعته-آنلاین-brightgreen?style=for-the-badge)](https://t.me/RoozanehHelp)
-[![Channel](https://img.shields.io/badge/کانال_رسمی_اطلاع‌رسانی-@RoozanehNet-2CA5E0?style=for-the-badge&logo=telegram)](https://t.me/RoozanehNet)
+[![Channel](https://img.shields.io/badge/کانال_رسمی_اطلاع‌رسانی-@joinroozaneh-2CA5E0?style=for-the-badge&logo=telegram)](https://t.me/joinroozaneh)
 [![Uptime](https://img.shields.io/badge/پایداری_شبکه-۹۹.۹۸%25-orange?style=for-the-badge)]()
 [![Updated](https://img.shields.io/badge/بروزرسانی-دسامبر_۲۰۲۶-blueviolet?style=for-the-badge)]()
 
@@ -226,7 +226,7 @@
 ## 📞 راه‌های ارتباطی و پشتیبانی شبکه‌ای
 
 * 🤖 **ربات رسمی سفارش، خرید و تست رایگان:** [<bdi>@RoozanehNetBot</bdi>](https://t.me/RoozanehNetBot?start=buy_vpn_landing)
-* 📢 **کانال اطلاع‌رسانی و وضعیت سرورها:** [<bdi>@RoozanehNet</bdi>](https://t.me/RoozanehNet)
+* 📢 **کانال اطلاع‌رسانی و وضعیت سرورها:** [<bdi>@joinroozaneh</bdi>](https://t.me/joinroozaneh)
 * 💬 **پشتیبانی فنی و ارتباط با ادمین:** [<bdi>@RoozanehHelp</bdi>](https://t.me/RoozanehHelp)
 * 🌐 **پرتال رسمی گیت‌هاب پیج:** [<bdi>roozaneh.github.io</bdi>](https://roozaneh.github.io/)
 
